@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peerapat Mukphanthong — Online Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text-main: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f172a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--surface);
+      color: var(--text-body);
+      line-height: 1.65;
+      padding: 48px 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 48px 52px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 32px;
+    }
+
+    header h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .role {
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      font-size: 0.93rem;
+      color: var(--text-body);
+    }
+
+    .contact-info a {
+      color: var(--text-main);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-info a:hover {
+      border-bottom-color: var(--text-main);
+    }
+
+    section {
+      margin-bottom: 32px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .profile-text {
+      font-size: 0.98rem;
+      color: var(--text-body);
+    }
+
+    .item {
+      margin-bottom: 20px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .item-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .item-date {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .item-subtitle {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: var(--surface);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 32px 24px;
+      }
+      header h1 {
+        font-size: 1.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Name & Address -->
+    <header>
+      <h1>Peerapat Mukphanthong</h1>
+      <p class="role">Video Editor &amp; Undergraduate Student</p>
+      <div class="contact-info">
+        <span>📍 Bang Yai, Nonthaburi, Thailand</span>
+        <span>✉️ <a href="mailto:koko@gmail.com">koko@gmail.com</a></span>
+      </div>
+    </header>
+
+    <main>
+      <!-- Profile Statement -->
+      <section>
+        <h2>Profile Statement</h2>
+        <p class="profile-text">
+          Creative and detail-oriented undergraduate student at the University of the Thai Chamber of Commerce (UTCC)
+          with hands-on experience in video editing and post-production. Skilled in Adobe Premiere Pro, After Effects,
+          Photoshop, and Canva, with a strong focus on pacing, visual storytelling, and clean graphic design.
+          Dedicated to producing engaging digital video content and continuously developing creative and technical skills.
+        </p>
+      </section>
+
+      <!-- Work Experience -->
+      <section>
+        <h2>Work Experience</h2>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Freelance Video Editor</span>
+            <span class="item-date">2025 – Present</span>
+          </div>
+          <div class="item-subtitle">Self-Employed · Nonthaburi &amp; Bangkok, Thailand</div>
+          <ul>
+            <li>Edited multi-camera podcasts, food show segments, and promotional travel videos using Adobe Premiere Pro.</li>
+            <li>Created intro title graphics, custom motion graphics templates, and visual transitions in After Effects and Photoshop.</li>
+            <li>Managed post-production workflows, audio synchronization, and cloud file delivery to meet project deadlines.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section>
+        <h2>Education</h2>
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">University of the Thai Chamber of Commerce (UTCC)</span>
+            <span class="item-date">Present</span>
+          </div>
+          <div class="item-subtitle">Undergraduate Student · Bangkok, Thailand</div>
+          <ul>
+            <li>Relevant Coursework: Business English, Film Analysis, Media Studies, and Digital Content Production.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section>
+        <h2>Skills</h2>
+        <div class="tags">
+          <span class="tag">Video Editing</span>
+          <span class="tag">Adobe Premiere Pro</span>
+          <span class="tag">Adobe After Effects</span>
+          <span class="tag">Adobe Photoshop</span>
+          <span class="tag">Motion Graphics</span>
+          <span class="tag">Canva</span>
+        </div>
+      </section>
+
+      <!-- Interests / Hobbies -->
+      <section>
+        <h2>Interests &amp; Hobbies</h2>
+        <div class="tags">
+          <span class="tag">🎸 Playing Guitar</span>
+          <span class="tag">🎬 Video Production &amp; Film</span>
+          <span class="tag">🎵 Music</span>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
